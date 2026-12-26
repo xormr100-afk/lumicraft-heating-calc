@@ -194,6 +194,24 @@
     padding: 11px 13px; font-size: 12.5px; color: var(--ink-2); line-height: 1.55;
   }
   .disclosure b { display: block; font-size: 11.5px; color: var(--amber); margin-bottom: 2px; letter-spacing: .02em; }
+  .disclosure-top {
+    --dt-bg: #ffe9c7;
+    --dt-bd: #f0c27a;
+    --dt-accent: #c2410c;
+    --dt-ink: #3b1d04;
+    background: var(--dt-bg); border: 1px solid var(--dt-bd); border-left: 5px solid var(--dt-accent);
+    border-radius: 10px; padding: 10px 13px; margin: 0 0 16px;
+    font-size: 13.5px; font-weight: 800; line-height: 1.5; color: var(--dt-ink);
+    box-shadow: 0 1px 2px rgba(180,83,9,.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    .disclosure-top {
+      --dt-bg: #3a2a14;
+      --dt-bd: #7c5a24;
+      --dt-accent: #f0a24a;
+      --dt-ink: #ffe9c7;
+    }
+  }
   .product-grid { display: grid; grid-template-columns: 1fr; gap: 9px; margin-top: 12px; }
   @media (min-width: 560px) { .product-grid { grid-template-columns: 1fr 1fr; } }
   .product-card {
@@ -274,6 +292,8 @@
   </header>
 
   <main>
+    <div class="disclosure-top" role="note">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
     <h1>겨울 난방가전<br><span class="hl">전기요금 10초 비교기</span></h1>
     <p class="lead">전기 고지서의 ‘한 달 사용량’만 넣어 보세요. 지금 쓰는 전기 위에 난방기기를 더했을 때 한 달에 얼마가 더 나오는지 기기별로 바로 비교합니다.</p>
     <div class="meta-row" aria-label="계산 기준">
@@ -360,7 +380,7 @@
 
       <div class="disclosure" role="note">
         <b>대가성 안내</b>
-        일부 링크는 제휴 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.
+        이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
       </div>
 
       <div class="product-grid" id="productGrid">
@@ -395,7 +415,7 @@
           <span class="pc-cta">가격 살펴보기 · 링크 준비 중</span>
         </a>
       </div>
-      <p class="hint">제품 링크는 제휴 파트너스 단축 링크가 연결되는 대로 열립니다. 가격·재고·배송 조건은 시점에 따라 달라집니다.</p>
+      <p class="hint">가격·재고·배송 조건은 쿠팡 상품 페이지 기준으로 시점에 따라 달라집니다.</p>
     </section>
 
     <section class="card stack" aria-labelledby="more-title">
