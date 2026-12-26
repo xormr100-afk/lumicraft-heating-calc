@@ -354,7 +354,7 @@
     </section>
 
     <!-- 3. 제휴 링크 + 더 알아보기 -->
-    <section class="card stack" id="affiliate" data-status="link-pending" aria-labelledby="affiliate-title">
+    <section class="card stack" id="affiliate" data-status="live" aria-labelledby="affiliate-title">
       <h2 class="sec-title" id="affiliate-title">절전형 제품 살펴보기</h2>
       <p class="sec-sub">같은 난방 효과라도 표시 소비전력(W)이 낮은 제품을 고르면 추가 요금이 줄어듭니다.</p>
 
@@ -590,14 +590,14 @@ var APPLIANCES = [
    해당 카드가 자동으로 'live' 상태로 바뀌고 새 창에서 열립니다.
    url 이 '#' 이면 'link-pending'(잠김) 상태로 남습니다.  */
 var AFFILIATE_LINKS = {
-  status: 'link-pending',
+  status: 'live',
   items: {
-    electric_mat:  { label: '전기요 · 전기매트',  hint: '표시 소비전력 95W급 · 탄소열선', url: '#' },
-    water_mat:     { label: '온수매트',           hint: '물순환 방식 · 300W급',          url: '#' },
-    carbon_heater: { label: '카본히터',           hint: '탄소열선 복사열 · 900W급',        url: '#' },
-    convector:     { label: '컨벡터 · 라디에이터', hint: '공기 가열 · 1,500W급',          url: '#' },
-    ptc_heater:    { label: 'PTC 온풍기',         hint: '바람 가열 · 2,000W급',           url: '#' },
-    humidifier:    { label: '가열식 가습기',       hint: '스테인리스 수조 · 150W급',       url: '#' },
+    electric_mat:  { label: '전기요 · 전기매트',  hint: '표시 소비전력 95W급 · 탄소열선', url: 'https://link.coupang.com/a/jNc97i5CPk' },
+    water_mat:     { label: '온수매트',           hint: '물순환 방식 · 300W급',          url: 'https://link.coupang.com/a/jNdt7s76Xs' },
+    carbon_heater: { label: '카본히터',           hint: '탄소열선 복사열 · 900W급',        url: 'https://link.coupang.com/a/jNdCWSYYw0' },
+    convector:     { label: '컨벡터 · 라디에이터', hint: '공기 가열 · 1,500W급',          url: 'https://link.coupang.com/a/jNdPtGZuma' },
+    ptc_heater:    { label: 'PTC 온풍기',         hint: '바람 가열 · 2,000W급',           url: 'https://link.coupang.com/a/jNdYAyzkMS' },
+    humidifier:    { label: '가열식 가습기',       hint: '스테인리스 수조 · 150W급',       url: 'https://link.coupang.com/a/jNdmWBriUu' },
     kmong:         { label: '상세 체크북 · 자동 계산 엑셀', hint: '승인 후 링크 연결 예정', url: '#' }
   }
 };
